@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Ejercicio1_Pilas/Ejercicio1_Pilas.iml" filepath="$PROJECT_DIR$/Ejercicio1_Pilas/Ejercicio1_Pilas.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Listasimple/Listasimple.iml" filepath="$PROJECT_DIR$/Listasimple/Listasimple.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/mixta-4-str-datos.iml" filepath="$PROJECT_DIR$/.idea/mixta-4-str-datos.iml" />
+    </modules>
+  </component>
+</project>
